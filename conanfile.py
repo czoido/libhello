@@ -25,7 +25,7 @@ class HelloRecipe(ConanFile):
         cmake_layout(self)
 
     def requirements(self):
-        self.requires("fmt/10.2.1")
+        self.requires("fmt/12.1.0")
 
     def generate(self):
         tc = CMakeToolchain(self)
